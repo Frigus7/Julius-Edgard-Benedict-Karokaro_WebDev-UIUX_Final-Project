@@ -1,0 +1,6 @@
+{
+  "name": "Toko Anugerah",
+  "description": "Aplikasi manajemen stok barang (inventaris) dan absensi karyawan Toko Anugerah secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
